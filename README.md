@@ -4,12 +4,6 @@
   <img src="image/image.jpg" width="600"/>
 </p>
 
-This repository contains my notes and code for learning LangChain.
-Below is a GitHub-ready `README.md` based on the uploaded **Generative AI with LangChain – Contents** PDF. It follows the four main sections and the 19-chapter learning structure.&#x20;
-
-0_Contents.pdf
-
-
 
 # Generative AI with LangChain
 
